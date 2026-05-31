@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes del Sistema</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>PrestaPrendas</h2>
+        <ul>
+            <li><a href="../index.html">🏠 Dashboard</a></li>
+            <li><a href="clientes.html">👥 Clientes</a></li>
+            <li><a href="prestamos.html">💰 Préstamos</a></li>
+            <li><a href="reportes.html">📊 Reportes y Estados</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h2>📊 Reporte General de Préstamos y Estados</h2>
+        <p>Monitoreo de carteras vigentes y prendas en almacén.</p>
+        <br>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID Contrato</th>
+                    <th>Cliente</th>
+                    <th>Garantía Prendaria</th>
+                    <th>Monto Total</th>
+                    <th>Estado del Préstamo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>PR-101</td>
+                    <td>Carlos Mendoza</td>
+                    <td>Laptop HP Core i7</td>
+                    <td>bs330.00</td>
+                    <td><span class="badge activo">Activo</span></td>
+                </tr>
+                <tr>
+                    <td>PR-102</td>
+                    <td>Ana Rodríguez</td>
+                    <td>Anillo de Oro 18K</td>
+                    <td>bs150.00</td>
+                    <td><span class="badge mora">Mora</span></td>
+                </tr>
+                <tr>
+                    <td>PR-103</td>
+                    <td>Luis Fernando</td>
+                    <td>Smart TV Samsung 55"</td>
+                    <td>bs450.00</td>
+                    <td><span class="badge cancelado">Cancelado</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <script src="../js/app.js"></script>
+</body>
+</html>
